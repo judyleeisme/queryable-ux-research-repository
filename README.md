@@ -8,6 +8,10 @@ I built the first version for my own team as the only UX researcher there. This 
 
 **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Asking the research repository a question in Claude and getting a cited answer" width="720">
+</p>
+
 ## How it works
 
 ### 1. Your research goes into one shared Claude Project
