@@ -1,12 +1,11 @@
 # Queryable UX Research Repository
 
-**For the sole UX researcher at a company. Built on Claude Projects.**
+**This is for you if you're the only UX researcher at your company. Built on Claude Projects.**
 
-**Evals: 12/12** on Claude Opus 5.5 ([results](evals/RESULTS.md)). Run 1 scored 11/12; the miss and its fix are documented.
+**Evals: 12/12** on Claude Opus 5.5 ([results](evals/RESULTS.md)).
 
-When you're the whole research team, you're also the research library. This turns your past studies, support themes, test results and metrics into a shared **Claude Project** your stakeholders chat with directly. A **Claude Skill** sets it up for you in about 10 minutes, with no coding.
+When you're the whole research team, you're also the research library. Instead of manually answering everyone's questions about existing research, this turns your past studies, support themes, test results and metrics into a shared **Claude Project** your stakeholders chat with directly. Your colleagues can check the repository first. If the evidence exists, they get a cited answer in seconds. If it doesn't, they get a one-line research request to send you. That way, you can allocate your time for actually doing the foundational work. A **Claude Skill** sets it up for you in about 10 minutes, with no coding.
 
-They check the repository first. If the evidence exists, they get a cited answer in seconds. If it doesn't, they get a one-line research request to send you. You stop being a search engine and spend your time on the foundational work that moves the needle.
 
 ---
 
