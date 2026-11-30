@@ -56,7 +56,7 @@ There are four steps. The first two take about ten minutes. The third depends on
 ### Step 1: Install the skill
 
 1. Click **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**. Don't unzip it.
-2. In Claude, open **Plugins** in the sidebar and upload the zip. In some versions of Claude, this is under **Settings**, then **Skills**.
+2. In Claude, open **Plugins** in the sidebar. Click **Add**, then **Upload plugin**, and choose the zip.
 
 ### Step 2: Answer the setup questions
 
@@ -118,7 +118,7 @@ Only if your company allows Claude for work data. Use your company's Claude acco
 <details>
 <summary><b>Do I need to know how to code?</b></summary>
 
-No. You download one file, upload it to Claude, and answer setup questions. Claude converts your research files for you.
+No. You download one file, upload it to Claude as a plugin, and answer setup questions. Claude converts your research files for you.
 
 </details>
 
