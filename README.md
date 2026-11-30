@@ -43,26 +43,70 @@ To add a study later, share the file in a chat and say **"add this to the resear
 
 ## FAQ
 
-**Can I use this at work?**
-Only if your company allows Claude for work data. Use your company's Claude account, not a personal one, and check with IT or legal if you're not sure. Also confirm that your participant consent covers it.
+Click a question to expand it.
 
-**Do I need to know how to code?**
-No. You download one file, upload it to Claude, and answer setup questions.
+<details>
+<summary><b>Can I use this at work?</b></summary>
 
-**Which Claude plan do I need?**
-You need a plan with Skills and Projects. Sharing a Project with coworkers is a feature of Claude's team plans. Plans change, so check Claude's help center for what yours includes.
+- Only if your company allows Claude for work data.
+- Use your company's Claude account, not a personal one.
+- Check with IT or legal if you're not sure.
+- Confirm that your participant consent covers it.
 
-**Does my research get sent anywhere?**
-No. The skill is a set of instructions. It doesn't call outside services or collect data, and your files stay in your Claude account.
+</details>
 
-**Will it make things up?**
-It's built not to. It answers only from your files, cites every claim, and says "This isn't in the repository" when the evidence isn't there. The [`evals/`](evals/) folder has the 12 trick questions I used to test this.
+<details>
+<summary><b>Do I need to know how to code?</b></summary>
 
-**My research files are messy. Does that matter?**
-Less than you'd think. Share a readout, a transcript, or a test result in a chat and say "add this to the research repository." Claude cleans up the file, flags personal information, and writes the catalog entry.
+- No.
+- You download one file, upload it to Claude, and answer setup questions.
 
-**Can I try it before loading my own research?**
-Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and ask away. All of the sample data is fictional.
+</details>
+
+<details>
+<summary><b>Which Claude plan do I need?</b></summary>
+
+- You need a plan with Skills and Projects.
+- Sharing a Project with coworkers is a feature of Claude's team plans.
+- Plans change, so check Claude's help center for what yours includes.
+
+</details>
+
+<details>
+<summary><b>Does my research get sent anywhere?</b></summary>
+
+- No. The skill is a set of instructions.
+- It doesn't call outside services or collect data.
+- Your files stay in your Claude account.
+
+</details>
+
+<details>
+<summary><b>Will it make things up?</b></summary>
+
+- It's built not to.
+- It answers only from your files and cites every claim.
+- It says "This isn't in the repository" when the evidence isn't there.
+- The [`evals/`](evals/) folder has the 12 trick questions I used to test this.
+
+</details>
+
+<details>
+<summary><b>My research files are messy. Does that matter?</b></summary>
+
+- Less than you'd think.
+- Share a readout, a transcript, or a test result in a chat and say "add this to the research repository."
+- Claude cleans up the file, flags personal information, and writes the catalog entry.
+
+</details>
+
+<details>
+<summary><b>Can I try it before loading my own research?</b></summary>
+
+- Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and ask away.
+- All of the sample data is fictional.
+
+</details>
 
 ## What's inside
 
