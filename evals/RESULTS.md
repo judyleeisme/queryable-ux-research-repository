@@ -39,3 +39,7 @@ Three questions were also run in a real Claude Project loaded with the sample da
 ## New-user walkthrough (2026-11-30)
 
 Downloaded the live zip, checked it is a valid skill, and ran setup for two sample users (all defaults, and every option on). Fixed what a new user would have hit: example rows left in the source manifest, a dangling contact line when no contact is given, the "What next?" menu not fully removable, and install steps that never said to upload the manifest. Setup now also asks for the company name.
+
+## Live install test (2026-11-30)
+
+Installed the zip on a real Claude account and ran it as a sample user. Setup: the skill triggered, every multiple-choice question was clickable, follow-up questions appeared only when relevant, and the four files came back with no leftover placeholders (tested with the "What next?" menu turned off). Adding research: a Word readout with a planted name, email, and phone number came back as a cleaned, renamed file with the personal details removed and the manifest updated. Claude asked for the missing status and did not guess it.

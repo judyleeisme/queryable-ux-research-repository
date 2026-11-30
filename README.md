@@ -49,16 +49,60 @@ No guessing, and no filling gaps with "best practices." It names the closest rel
 5. **Doesn't make decisions.** It shows the evidence and leaves the call to the team.
 6. **Keeps participants anonymous.** No names, emails, phone numbers, or addresses.
 
-## Install (no coding needed)
+## Set it up (no coding needed)
 
-1. **Download.** Click **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**. Don't unzip it.
-2. **Add to Claude.** In Claude, open **Settings**, find **Skills**, and upload the zip.
-3. **Set up.** In a new chat, type **"Set up my research repository."** Answer four short rounds of mostly multiple-choice questions.
-4. **Add your research.** In the same chat, share your readouts, transcripts, and test results, and say **"add these to the research repository."** Claude names each file, flags personal information, and catalogs it in the source manifest.
-5. **Make a Claude Project.** Paste the `PROJECT_INSTRUCTIONS.md` from setup into the Project's instructions. Upload `SOURCE_MANIFEST.md` and the research files Claude gave back.
-6. **Share the Project with your company.** Stakeholders ask their questions there.
+There are four steps. The first two take about ten minutes. The third depends on how much research you have.
 
-To add a study later, share the file in a chat and say **"add this to the research repository,"** then upload the new file and the updated manifest to the Project.
+### Step 1: Install the skill
+
+1. Click **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**. Don't unzip it.
+2. In Claude, open **Plugins** in the sidebar and upload the zip. In some versions of Claude, this is under **Settings**, then **Skills**.
+
+### Step 2: Answer the setup questions
+
+Start a new chat and type **"Set up my research repository."** Claude asks 14 short questions, and most are one click.
+
+<p align="center">
+  <img src="assets/setup-questions.png" alt="A clickable setup question in Claude" width="640">
+</p>
+
+When you finish, Claude gives you four files:
+
+| File | What it is | Where it goes |
+|---|---|---|
+| `PROJECT_INSTRUCTIONS.md` | The rules your repository follows | Pasted into the Project in Step 4 |
+| `SOURCE_MANIFEST.md` | The catalog of your studies, empty for now | Uploaded to the Project in Step 4 |
+| `CONFIG.md` | Your setup answers | Stays with you |
+| `REQUEST_LOG.md` | A place to track research requests | Stays with you |
+
+### Step 3: Add your research
+
+Your studies are probably Word documents, PDFs, and slide decks with names like "readout FINAL v2." You don't convert or rename anything by hand. In the same chat:
+
+1. **Attach your files** and say **"add these to the research repository."** You can add one file or several at once.
+2. **Answer what Claude can't find.** If a file doesn't state its date, sample size, or status, Claude asks. It doesn't guess.
+3. **Decide what happens to personal information.** Claude flags names, emails, and phone numbers, and offers to remove them.
+
+<p align="center">
+  <img src="assets/add-research-pii.png" alt="Claude flagging personal information in a research file" width="560">
+</p>
+
+4. **Get two things back for each file:** a cleaned text file with a standard name, and an updated `SOURCE_MANIFEST.md` with the study cataloged.
+
+<p align="center">
+  <img src="assets/add-research-result.png" alt="A Word readout converted into a cleaned, cataloged file" width="720">
+</p>
+
+### Step 4: Build and share the Project
+
+1. In Claude, create a **Project**.
+2. Paste `PROJECT_INSTRUCTIONS.md` into the Project's instructions.
+3. Upload `SOURCE_MANIFEST.md` and the cleaned files from Step 3. Leave the original Word and PDF files out, since they still contain the personal information.
+4. Share the Project with your company. Stakeholders ask their questions there.
+
+### Adding a study later
+
+Attach it in a chat and say **"add this to the research repository."** Then upload the new cleaned file to the Project, and replace the old `SOURCE_MANIFEST.md` with the updated one.
 
 ## FAQ
 
@@ -74,7 +118,7 @@ Only if your company allows Claude for work data. Use your company's Claude acco
 <details>
 <summary><b>Do I need to know how to code?</b></summary>
 
-No. You download one file, upload it to Claude, and answer setup questions.
+No. You download one file, upload it to Claude, and answer setup questions. Claude converts your research files for you.
 
 </details>
 
@@ -102,7 +146,7 @@ It's built not to. It answers only from your files and cites every claim. It say
 <details>
 <summary><b>My research files are messy. Does that matter?</b></summary>
 
-Less than you'd think. Share a readout, a transcript, or a test result in a chat and say "add this to the research repository." Claude cleans up the file, flags personal information, and writes the catalog entry.
+Less than you'd think. Word documents, PDFs, and slide decks all work. Claude converts each one into a clean text file, flags personal information, and catalogs it. See Step 3.
 
 </details>
 
