@@ -12,11 +12,15 @@ This queryable UX research repository lets your stakeholders query your second r
 
 ![The Research Repository project in Claude](assets/project-home.png)
 
-**2. Anyone asks a question in plain language and gets a cited answer.**
+**2. Your studies, tests, and data sit in the Project, cataloged in one source manifest.**
+
+![The Project's research files and source manifest](assets/source-files.png)
+
+**3. Anyone asks a question in plain language and gets a cited answer.**
 
 ![A cited answer from the repository](assets/cited-answer.png)
 
-**3. If the answer isn't there, it says so and sends them to you.**
+**4. If the answer isn't there, it says so and sends them to you.**
 
 ![The repository saying an answer isn't there](assets/not-in-repository.png)
 
