@@ -1,6 +1,6 @@
 # Queryable UX Research Repository
 
-**For the only UX researcher at your company. Built on Claude Projects.**
+**This is for you if you're the only UX researcher at your company. Built on Claude Projects.**
 
 When you're the whole research team, every "do we know anything about…?" lands on you. This turns your past research into a Claude Project your stakeholders can ask directly. If the evidence exists, they get a cited answer in seconds. If it doesn't, they come to you. You get your time back for the research that moves the needle.
 
