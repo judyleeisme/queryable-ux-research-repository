@@ -7,15 +7,15 @@
 - CHANNELS: the Spokeway app
 
 ## Owner and contacts
-- OWNER_NAME: Sam Rivera
-- OWNER_TITLE: UX Research Lead
-- OWNER_CONTACT: sam.rivera@example.com
-- REQUESTS_GO_TO: Sam Rivera
+- OWNER_NAME: Judy Lee
+- OWNER_TITLE: UX Research
+- OWNER_CONTACT:
+- REQUESTS_GO_TO: Judy Lee
 
 ## Domains
 | Prefix | Domain | Steward |
 |---|---|---|
-| UXR_ | User research | Sam Rivera |
+| UXR_ | User research | Judy Lee |
 | VOC_ | Voice of the customer | Rider Support team |
 | EXP_ | Experimentation | Growth team |
 | EA_ | Analytics | Data team |
@@ -30,7 +30,7 @@
 ## People and privacy
 - PARTICIPANT_NAMING: strict
 - EMPLOYEE_NAMING: role-only
-- PII_REPORTS_TO: Sam Rivera
+- PII_REPORTS_TO: Judy Lee
 
 ## Thresholds
 - LARGE_SAMPLE: 200

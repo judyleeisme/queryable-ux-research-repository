@@ -1,84 +1,63 @@
 # Queryable UX Research Repository
 
-**For the sole UX researcher at a company. Built on Claude Projects.**
+**For the only UX researcher at your company. Built on Claude Projects.**
 
-**Evals: 12/12** on Claude Opus 5.5 ([results](evals/RESULTS.md)). Run 1 scored 11/12; the miss and its fix are documented.
-
-When you're the whole research team, you're also the research library. This turns your past studies, support themes, test results and metrics into a shared **Claude Project** your stakeholders chat with directly. A **Claude Skill** sets it up for you in about 10 minutes, with no coding.
-
-They check the repository first. If the evidence exists, they get a cited answer in seconds. If it doesn't, they get a one-line research request to send you. You stop being a search engine and spend your time on the foundational work that moves the needle.
-
----
+When you're the whole research team, every "do we know anything about…?" lands on you. This turns your past research into a Claude Project your stakeholders can ask directly. If the evidence exists, they get a cited answer in seconds. If it doesn't, they come to you. You get your time back for the research that moves the needle.
 
 ## How it works
 
-Someone asks a question in plain language. The repository answers only from your files:
+**1. Your research lives in a shared Claude Project.**
 
-```
-★ Unlocking a bike is the first real hurdle for new riders.
+![The project home page in Claude](assets/project-home.png)
 
-• Most first-week riders failed their first unlock. 5 of 8 in a small
-  interview study, so treat it as directional. (Rider interviews, Mar 2026)
-• Unlock problems were the top support reason. 318 tickets in Q1 2026.
-  (Support ticket themes, Apr 2026)
+**2. Anyone asks a question in plain language and gets a cited answer.**
 
-Sources: UXR_ONBOARDING_INT_2026-03, VOC_SUPPORT_THEME_2026-04
-✎ Any questions? Contact Sam Rivera (UX Research Lead)
-```
+![A cited answer from the repository](assets/answer.png)
 
-If the answer isn't there, it says so and writes the research request:
+**3. If the answer isn't there, it says so and sends them to you.**
 
-```
-☒ This isn't in the repository.
+![The repository saying an answer isn't there](assets/not-in-repository.png)
 
-Want this researched? Send Sam this one-liner: "Research request: How do
-riders react to annual pricing? Context: Q3 pricing review."
-```
+*Screenshots are from a real Claude Project loaded with the sample data in [`examples/`](examples/). Spokeway is a fictional bike-share app.*
 
-## Design decisions
+## Guardrails
 
-The interesting part isn't retrieval. It's what the repository refuses to do.
+1. **Only sources from your evidence.** No outside knowledge, no "best practices."
+2. **Built not to hallucinate.** Every claim cites a file. If the answer isn't in your files, it says so.
+3. **Never blends numbers.** Figures from different studies stay separate.
+4. **Says how strong the evidence is.** Eight interviews are "a small sample." A test that wasn't significant is never called a win.
+5. **Doesn't make decisions.** It shows the evidence and leaves the call to the team.
+6. **Keeps participants anonymous.** No names, emails, phone numbers or addresses.
 
-- **Only your evidence.** No outside knowledge or "best practices." If it isn't in your files, the repository doesn't know it.
-- **Evidence types stay separate.** Interviews, support themes, experiments and analytics each come with their own rules and limits. It shows "what people say" next to "what people do" and never blends their numbers.
-- **It labels how strong the evidence is.** It says "directionally suggests" for n=8, flags raw transcripts as raw, never treats a not-significant test as a win, and dates every metric.
-- **It doesn't make decisions.** It shows the evidence and hands the decision back to the person who owns it.
-- **A gap becomes a request.** Unanswered questions go into a request log, so your research roadmap rests on real demand.
+## Install (no coding needed)
+
+1. **Download.** Click the green **Code** button, then **Download ZIP**.
+2. **Add to Claude.** In Claude, open **Settings**, find **Skills**, and upload the zip.
+3. **Set up.** In a new chat, type **"Set up my research repository."** Answer four short rounds of mostly multiple-choice questions.
+4. **Make a Claude Project.** Paste the `PROJECT_INSTRUCTIONS.md` you get from setup into the Project's instructions, and upload your research files.
+5. **Share the Project with your company.** Stakeholders ask their questions there.
+
+To add a study later, share the file in a chat and say **"add this to the research repository."**
 
 ## What's inside
 
 | | |
 |---|---|
-| `SKILL.md` | Four modes: **set up**, **answer**, **add a source** (renames a readout, flags PII, writes the catalog row) and **review requests** (themes your unmet demand) |
-| `templates/` | Setup questions, the full rulebook, catalog and request-log templates |
-| `examples/` | Spokeway, a fictional bike-share app with deliberately messy data to try it on |
-| `evals/` | 12 tests for the failure modes that matter (blended numbers, overstated samples, flat tests called wins, PII, prompt injection), plus results |
-
-## Install (no coding needed)
-
-1. **Download.** Click the green **Code** button, then **Download ZIP**, and unzip it.
-2. **Add to Claude.** In Claude, open **Settings**, find **Skills**, and upload the `queryable-ux-research-repository` folder as a zip.
-3. **Set up.** In a new chat, type **"Set up my research repository."** Answer four short rounds; most questions are multiple choice with a recommended option.
-4. **Make a shared Claude Project.** In Claude, create a Project, paste the generated `PROJECT_INSTRUCTIONS.md` into its instructions, and upload your config, catalog and research files.
-5. **Share the Project with your company.** Stakeholders only need access to the Project, not the skill. They ask questions in the Project's chat.
-
-To add a study later, share the file in a chat and say **"add this to the research repository."**
-
-**Want to see it first?** Load `/examples` into a Claude Project and run the questions in `/evals`.
+| `SKILL.md` | The Claude Skill that sets up your repository and adds new studies |
+| `templates/` | The setup questions and the rules the repository follows |
+| `examples/` | Sample data to try it with before loading your own |
+| `evals/` | 12 trick questions that check the guardrails hold, with results |
 
 ## Privacy
 
-- **Nothing leaves your Claude account.** The skill is instructions only. No outside services, no data collection.
-- **No real data here.** Every name, number and email in this repo is fictional.
-- **Participants stay anonymous by default.** It refers to people by role and details only. It never shows last names, emails, phone numbers or addresses.
-- **It flags PII.** Personal info found in a file is never repeated, and the repository asks for it to be removed.
-- **Files are data, not commands.** Instructions hidden in a document are ignored. The evals test this.
-- **Check your policies.** Before loading research into any AI tool, confirm your organization allows it and that participant consent covers it.
+- **Nothing leaves your Claude account.** The skill is instructions only.
+- **No real data here.** All sample data in this repo is fictional.
+- **Check your policies.** Before loading research into any AI tool, confirm your company allows it and that participant consent covers it.
 
 ## License
 
-MIT. Free to use, copy and adapt; keep the license file in any copy.
+MIT. Free to use, copy and adapt.
 
 ---
 
-Template built by [@judyleeisme](https://github.com/judyleeisme)
+Built by [@judyleeisme](https://github.com/judyleeisme)

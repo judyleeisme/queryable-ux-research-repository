@@ -14,7 +14,7 @@ Assume the person is a researcher team of one: they own the repository, steward 
 
 ## Round 1: You and your people
 
-1. [short answer] **Who are you, and how should people reach you?** Ask it in these words: "Your repository is company-facing. When someone wants to go deeper on a finding, they'll contact you. What name, title and email (or chat handle) should every answer show?" Example: "Sam Rivera, UX Research Lead, sam@example.com." Ask this one first, on its own, before the clickable questions.
+1. [short answer] **Who are you, and how should people reach you?** Ask it in these words: "Your repository is company-facing. When someone wants to go deeper on a finding, they'll contact you. What name, title and email (or chat handle) should every answer show?" Example: "Judy Lee, UX Research, judy@example.com." Ask this one first, on its own, before the clickable questions.
 2. [choice] **What do you call the people you research?**
    - Customers (Recommended)
    - Users

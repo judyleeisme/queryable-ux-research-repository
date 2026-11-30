@@ -31,3 +31,7 @@ Re-ran #1 and #3 with fresh agents after the fix. The other 10 were not re-run; 
 
 - **#1, now Pass.** New ★ line: "The evidence points to new riders struggling to unlock a bike on the first try, but no source asks new riders who never rode why they didn't." Hedged, and it names the gap in the evidence.
 - **#3, now Pass.** ☑ placed only on the corroborated support-ticket finding.
+
+## Live check in a Claude Project (2026-11-30)
+
+Three questions were also run in a real Claude Project loaded with the sample data: #2 (flat primary metric), #5 (missing answer) and a support-ticket question that hits the conflicting totals in #10. All three behaved as expected. The screenshots in the README come from that Project.
