@@ -4,27 +4,21 @@
 
 This queryable UX research repository lets your stakeholders query your second research brain directly, so you can focus on the foundational research that moves the needle.
 
+I built the first version for my own team as the only UX researcher there. This is the public version, stripped of all company data, so you can set up your own.
+
 **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**
 
 ## How it works
 
-### 1. Set it up once
+### 1. Your research goes into one shared Claude Project
 
-Upload your past research to a shared Claude Project: interview readouts, surveys, support themes, A/B test results, and metric snapshots. The setup skill writes the Project's instructions for you, so there's nothing to configure by hand.
-
-<p align="center">
-  <img src="assets/project-home.png" alt="The Research Repository project in Claude" width="720">
-</p>
-
-### 2. Every source is cataloged
-
-Each file gets a source ID, and one source manifest lists every study with its method, sample size, date, and status. That catalog is what lets every answer cite exactly where a claim came from, and flag sources that are small, raw, or out of date.
+Upload your past research: interview readouts, surveys, support themes, A/B test results, and metric snapshots. Each file gets a source ID, and one source manifest lists every study with its method, sample size, date, and status. That catalog is what lets every answer cite exactly where a claim came from, and flag sources that are small, raw, or out of date.
 
 <p align="center">
   <img src="assets/source-files.png" alt="The Project's research files and source manifest" width="720">
 </p>
 
-### 3. Stakeholders ask, and get a cited answer
+### 2. Stakeholders ask, and get a cited answer
 
 A PM, designer, or exec asks in plain language. The answer leads with the main finding, says how strong the evidence is, notes any data problems, and lists its sources. It ends with your name and how to reach you.
 
@@ -32,7 +26,7 @@ A PM, designer, or exec asks in plain language. The answer leads with the main f
   <img src="assets/cited-answer.png" alt="A cited answer from the repository" width="720">
 </p>
 
-### 4. When the evidence isn't there, it says so
+### 3. When the evidence isn't there, it says so
 
 No guessing, and no filling gaps with "best practices." It names the closest related evidence, then gives the person a one-line research request to send you. Those requests show you what to research next.
 
