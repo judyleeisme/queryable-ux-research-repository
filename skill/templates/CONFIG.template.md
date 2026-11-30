@@ -6,7 +6,6 @@ Filled in by setup. Edit any line by hand later; the repository reads this file 
 - REPO_NAME: Queryable UX Research Repository
 - ORG: our team
 - PEOPLE: customers
-- CHANNELS: our product
 
 ## Owner and contacts
 - OWNER_NAME:

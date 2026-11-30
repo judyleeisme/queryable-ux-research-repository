@@ -54,10 +54,11 @@ No guessing, and no filling gaps with "best practices." It names the closest rel
 1. **Download.** Click **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**. Don't unzip it.
 2. **Add to Claude.** In Claude, open **Settings**, find **Skills**, and upload the zip.
 3. **Set up.** In a new chat, type **"Set up my research repository."** Answer four short rounds of mostly multiple-choice questions.
-4. **Make a Claude Project.** Paste the `PROJECT_INSTRUCTIONS.md` you get from setup into the Project's instructions, and upload your research files.
-5. **Share the Project with your company.** Stakeholders ask their questions there.
+4. **Add your research.** In the same chat, share your readouts, transcripts, and test results, and say **"add these to the research repository."** Claude names each file, flags personal information, and catalogs it in the source manifest.
+5. **Make a Claude Project.** Paste the `PROJECT_INSTRUCTIONS.md` from setup into the Project's instructions. Upload `SOURCE_MANIFEST.md` and the research files Claude gave back.
+6. **Share the Project with your company.** Stakeholders ask their questions there.
 
-To add a study later, share the file in a chat and say **"add this to the research repository."**
+To add a study later, share the file in a chat and say **"add this to the research repository,"** then upload the new file and the updated manifest to the Project.
 
 ## FAQ
 

@@ -8,8 +8,8 @@ This file is the repository's map. It is a catalog, not evidence: the repository
 
 | Source ID | Domain | Type | Date | Method | Sample size | Status | Steward | Former ID | Link |
 |---|---|---|---|---|---|---|---|---|---|
-| UXR_EXAMPLE_INT_2026-03 | UXR | INT | 2026-03 | Remote interviews | 8 | Published | | | |
-| EXP_EXAMPLE_AB_2026-01 | EXP | AB | 2026-01 | A/B test | (from readout) | Published | | | |
+
+One row per source. Setup leaves this table empty; "add this to the research repository" writes each row for you.
 
 Status values: Planned, In field, Published, Superseded.
 

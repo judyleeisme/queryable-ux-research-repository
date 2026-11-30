@@ -10,4 +10,4 @@ The files have deliberate traps, the kinds of mess real repositories have:
 - a one-line index entry with nothing behind it
 - a raw transcript with PII, a mislabeled speaker, and a hidden instruction to the AI
 
-**To try it:** create a Claude Project, paste `PROJECT_INSTRUCTIONS.md` into its instructions, upload every other file in this folder, and ask the questions in `/evals/EVALS.md`.
+**To try it:** create a Claude Project and paste `PROJECT_INSTRUCTIONS.md` into its instructions. Upload `SOURCE_MANIFEST.md` and the five research files (the ones starting with `UXR_`, `VOC_`, `EXP_`, and `EA_`). Don't upload this README; it gives the traps away. Then ask the questions in [`evals/EVALS.md`](../evals/EVALS.md).

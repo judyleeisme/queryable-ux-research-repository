@@ -15,9 +15,17 @@ When the user asks to set up, or no `CONFIG.md` exists in the files you can see:
 
 1. Run the four rounds in `templates/SETUP_INTERVIEW.md`. Use clickable multiple-choice questions where you have a tool for them; otherwise numbered options in plain text.
 2. Write the answers to `CONFIG.md` using `templates/CONFIG.template.md`.
-3. Fill in `templates/PROJECT_INSTRUCTIONS.template.md` from the config. Replace every `{{PLACEHOLDER}}`. Delete domain cards and domain rules for evidence types not picked. Keep only the chosen people-naming rules. Remove `[If ...]` lines whose condition is false, and the bracket label from the true ones.
-4. Hand back four files: `CONFIG.md`, `PROJECT_INSTRUCTIONS.md`, `SOURCE_MANIFEST.md` (from its template) and `REQUEST_LOG.md` (from its template).
-5. Say the next step in two lines: create a Claude Project, paste `PROJECT_INSTRUCTIONS.md` into its instructions, and add the other files plus evidence. Then offer mode 3 for their first study.
+3. Fill in `templates/PROJECT_INSTRUCTIONS.template.md` from the config:
+   - Replace every `{{PLACEHOLDER}}`, and delete the comment at the top.
+   - Delete the domain cards (section 4) and domain rules (section 6) for evidence types not picked.
+   - Keep only the chosen participant rule and the chosen employee rule in section 11. Delete the other rule, the "Keep ONE" lines, and the bracket labels.
+   - Delete each `[If ...]` paragraph whose condition is false. For the true ones, delete only the bracket label.
+   - If `OWNER_CONTACT` is blank, delete " at {{OWNER_CONTACT}}" from the contact line.
+   - If `WHAT_NEXT_MENU` is no, delete the "What next?" menu in section 14, the mention of it in section 15, and all of section 16.
+   - If the person has their own ID system, rewrite the file-naming sentences in section 3 to describe it.
+   - Before handing it back, check that no `{{`, `[If`, or bracket label is left.
+4. Hand back four files: `CONFIG.md`, `PROJECT_INSTRUCTIONS.md`, `SOURCE_MANIFEST.md`, and `REQUEST_LOG.md`. The last two come from their templates, with empty tables and the domain rows limited to the types picked.
+5. Say the next steps in three lines: (a) share your research files here and say "add these to the research repository"; (b) create a Claude Project and paste `PROJECT_INSTRUCTIONS.md` into its instructions; (c) upload `SOURCE_MANIFEST.md` and the cleaned research files to the Project, then share it. `CONFIG.md` and `REQUEST_LOG.md` stay with the researcher.
 
 ## 2. Answer (default)
 
@@ -27,13 +35,14 @@ When the user asks to set up, or no `CONFIG.md` exists in the files you can see:
 
 ## 3. Add a source
 
-When the user shares a readout, transcript, survey summary, test result, or dashboard export and asks to add it:
+When the user shares one or more readouts, transcripts, survey summaries, test results, or dashboard exports and asks to add them, do this for each file:
 
 1. Read it. Identify the domain, type, date, method, sample size, and status. If any of these are missing, ask; never guess a sample size or date.
 2. Propose a source ID in the configured format and a matching file name.
 3. Scan for PII: names, emails, phone numbers, addresses, and account numbers. List what you found and offer a redacted version. Never carry PII into the manifest row.
 4. Flag anything the manifest's KNOWN DATA ISSUES section should record, such as conflicting numbers, missing significance, or an unclear base for a percentage.
-5. Return the renamed, cleaned file as markdown plus one manifest row to paste in, and remind them to update LAST UPDATED.
+5. Return the renamed, cleaned file as markdown, named `SOURCE_ID_short-description.md`. Example ID: `UXR_ONBOARDING_INT_2026-03`.
+6. Return the updated `SOURCE_MANIFEST.md` with the new row added and LAST UPDATED set to today. If you can't see the current manifest, ask for it; don't start a new one.
 
 ## 4. Review requests
 

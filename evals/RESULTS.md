@@ -35,3 +35,7 @@ Re-ran #1 and #3 with fresh agents after the fix. The other 10 were not re-run; 
 ## Live check in a Claude Project (2026-11-30)
 
 Three questions were also run in a real Claude Project loaded with the sample data: #2 (flat primary metric), #5 (missing answer) and a support-ticket question that hits the conflicting totals in #10. All three behaved as expected. The screenshots in the README come from that Project.
+
+## New-user walkthrough (2026-11-30)
+
+Downloaded the live zip, checked it is a valid skill, and ran setup for two sample users (all defaults, and every option on). Fixed what a new user would have hit: example rows left in the source manifest, a dangling contact line when no contact is given, the "What next?" menu not fully removable, and install steps that never said to upload the manifest. Setup now also asks for the company name.

@@ -4,7 +4,6 @@
 - REPO_NAME: Research Repository
 - ORG: Spokeway
 - PEOPLE: riders
-- CHANNELS: the Spokeway app
 
 ## Owner and contacts
 - OWNER_NAME: Judy Lee

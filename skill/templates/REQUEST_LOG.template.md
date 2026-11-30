@@ -4,6 +4,5 @@ Every time someone sends you a "Research request:" one-liner, paste it here. Onc
 
 | Date | Request (as sent) | Team | Adjacent evidence it mentioned | Status |
 |---|---|---|---|---|
-| 2026-06-02 | How do new riders react to annual pricing? | Growth | None | Open |
 
 Status values: Open, Planned, Answered (add the source ID), Won't do.
