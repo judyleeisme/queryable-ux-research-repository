@@ -2,13 +2,15 @@
 
 **This is for you if you're the only UX researcher at your company. Built on Claude Projects.**
 
-When you're the whole research team, every "do we know anything about…?" lands on you. This turns your past research into a Claude Project your stakeholders can ask directly. If the evidence exists, they get a cited answer in seconds. If it doesn't, they come to you. You get your time back for the research that moves the needle.
+This queryable UX research repository lets your stakeholders query your second research brain directly, so you can focus on the foundational research that moves the needle.
+
+**[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**
 
 ## How it works
 
 **1. Your research lives in a shared Claude Project.**
 
-![The project home page in Claude](assets/project-home.png)
+![The Research Repository project in Claude](assets/project-home.png)
 
 **2. Anyone asks a question in plain language and gets a cited answer.**
 
@@ -18,20 +20,20 @@ When you're the whole research team, every "do we know anything about…?" lands
 
 ![The repository saying an answer isn't there](assets/not-in-repository.png)
 
-*Screenshots are from a real Claude Project loaded with the sample data in [`examples/`](examples/). Spokeway is a fictional bike-share app.*
+*Screenshots are from a real Claude Project loaded with the fictional sample data in [`examples/`](examples/).*
 
 ## Guardrails
 
-1. **Only sources from your evidence.** No outside knowledge, no "best practices."
+1. **Only sources from your evidence.** No outside knowledge, and no "best practices."
 2. **Built not to hallucinate.** Every claim cites a file. If the answer isn't in your files, it says so.
 3. **Never blends numbers.** Figures from different studies stay separate.
 4. **Says how strong the evidence is.** Eight interviews are "a small sample." A test that wasn't significant is never called a win.
 5. **Doesn't make decisions.** It shows the evidence and leaves the call to the team.
-6. **Keeps participants anonymous.** No names, emails, phone numbers or addresses.
+6. **Keeps participants anonymous.** No names, emails, phone numbers, or addresses.
 
 ## Install (no coding needed)
 
-1. **Download.** Click the green **Code** button, then **Download ZIP**.
+1. **Download.** Click **[Download the skill (.zip)](https://github.com/judyleeisme/queryable-ux-research-repository/raw/main/queryable-ux-research-repository.zip)**. Don't unzip it.
 2. **Add to Claude.** In Claude, open **Settings**, find **Skills**, and upload the zip.
 3. **Set up.** In a new chat, type **"Set up my research repository."** Answer four short rounds of mostly multiple-choice questions.
 4. **Make a Claude Project.** Paste the `PROJECT_INSTRUCTIONS.md` you get from setup into the Project's instructions, and upload your research files.
@@ -39,24 +41,42 @@ When you're the whole research team, every "do we know anything about…?" lands
 
 To add a study later, share the file in a chat and say **"add this to the research repository."**
 
+## FAQ
+
+**Can I use this at work?**
+Only if your company allows Claude for work data. Use your company's Claude account, not a personal one, and check with IT or legal if you're not sure. Also confirm that your participant consent covers it.
+
+**Do I need to know how to code?**
+No. You download one file, upload it to Claude, and answer setup questions.
+
+**Which Claude plan do I need?**
+You need a plan with Skills and Projects. Sharing a Project with coworkers is a feature of Claude's team plans. Plans change, so check Claude's help center for what yours includes.
+
+**Does my research get sent anywhere?**
+No. The skill is a set of instructions. It doesn't call outside services or collect data, and your files stay in your Claude account.
+
+**Will it make things up?**
+It's built not to. It answers only from your files, cites every claim, and says "This isn't in the repository" when the evidence isn't there. The [`evals/`](evals/) folder has the 12 trick questions I used to test this.
+
+**My research files are messy. Does that matter?**
+Less than you'd think. Share a readout, a transcript, or a test result in a chat and say "add this to the research repository." Claude cleans up the file, flags personal information, and writes the catalog entry.
+
+**Can I try it before loading my own research?**
+Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and ask away. All of the sample data is fictional.
+
 ## What's inside
 
 | | |
 |---|---|
+| `queryable-ux-research-repository.zip` | The skill, ready to upload to Claude |
 | `SKILL.md` | The Claude Skill that sets up your repository and adds new studies |
 | `templates/` | The setup questions and the rules the repository follows |
 | `examples/` | Sample data to try it with before loading your own |
 | `evals/` | 12 trick questions that check the guardrails hold, with results |
 
-## Privacy
-
-- **Nothing leaves your Claude account.** The skill is instructions only.
-- **No real data here.** All sample data in this repo is fictional.
-- **Check your policies.** Before loading research into any AI tool, confirm your company allows it and that participant consent covers it.
-
 ## License
 
-MIT. Free to use, copy and adapt.
+MIT. Free to use, copy, and adapt.
 
 ---
 

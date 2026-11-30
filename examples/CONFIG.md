@@ -1,7 +1,7 @@
 # Queryable UX Research Repository config (Spokeway sample)
 
 ## Basics
-- REPO_NAME: Spokeway Research Repository
+- REPO_NAME: Research Repository
 - ORG: Spokeway
 - PEOPLE: riders
 - CHANNELS: the Spokeway app
@@ -9,7 +9,7 @@
 ## Owner and contacts
 - OWNER_NAME: Judy Lee
 - OWNER_TITLE: UX Research
-- OWNER_CONTACT:
+- OWNER_CONTACT: judy.lee@example.com
 - REQUESTS_GO_TO: Judy Lee
 
 ## Domains
