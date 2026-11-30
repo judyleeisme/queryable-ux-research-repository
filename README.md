@@ -14,7 +14,7 @@ This queryable UX research repository lets your stakeholders query your second r
 
 **2. Anyone asks a question in plain language and gets a cited answer.**
 
-![A cited answer from the repository](assets/answer.png)
+![A cited answer from the repository](assets/cited-answer.png)
 
 **3. If the answer isn't there, it says so and sends them to you.**
 
