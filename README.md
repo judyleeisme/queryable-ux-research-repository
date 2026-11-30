@@ -99,8 +99,7 @@ Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and
 | | |
 |---|---|
 | `queryable-ux-research-repository.zip` | The skill, ready to upload to Claude |
-| `SKILL.md` | The Claude Skill that sets up your repository and adds new studies |
-| `templates/` | The setup questions and the rules the repository follows |
+| `skill/` | The same skill, unzipped, so you can read how it works |
 | `examples/` | Sample data to try it with before loading your own |
 | `evals/` | 12 trick questions that check the guardrails hold, with results |
 
