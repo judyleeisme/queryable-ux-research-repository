@@ -48,63 +48,49 @@ Click a question to expand it.
 <details>
 <summary><b>Can I use this at work?</b></summary>
 
-- Only if your company allows Claude for work data.
-- Use your company's Claude account, not a personal one.
-- Check with IT or legal if you're not sure.
-- Confirm that your participant consent covers it.
+Only if your company allows Claude for work data. Use your company's Claude account, not a personal one. Check with IT or legal if you're not sure. Confirm that your participant consent covers it.
 
 </details>
 
 <details>
 <summary><b>Do I need to know how to code?</b></summary>
 
-- No.
-- You download one file, upload it to Claude, and answer setup questions.
+No. You download one file, upload it to Claude, and answer setup questions.
 
 </details>
 
 <details>
 <summary><b>Which Claude plan do I need?</b></summary>
 
-- You need a plan with Skills and Projects.
-- Sharing a Project with coworkers is a feature of Claude's team plans.
-- Plans change, so check Claude's help center for what yours includes.
+You need a plan with Skills and Projects. Sharing a Project with coworkers is a feature of Claude's team plans. Plans change, so check Claude's help center for what yours includes.
 
 </details>
 
 <details>
 <summary><b>Does my research get sent anywhere?</b></summary>
 
-- No. The skill is a set of instructions.
-- It doesn't call outside services or collect data.
-- Your files stay in your Claude account.
+No. The skill is a set of instructions. It doesn't call outside services or collect data. Your files stay in your Claude account.
 
 </details>
 
 <details>
 <summary><b>Will it make things up?</b></summary>
 
-- It's built not to.
-- It answers only from your files and cites every claim.
-- It says "This isn't in the repository" when the evidence isn't there.
-- The [`evals/`](evals/) folder has the 12 trick questions I used to test this.
+It's built not to. It answers only from your files and cites every claim. It says "This isn't in the repository" when the evidence isn't there. The [`evals/`](evals/) folder has the 12 trick questions I used to test this.
 
 </details>
 
 <details>
 <summary><b>My research files are messy. Does that matter?</b></summary>
 
-- Less than you'd think.
-- Share a readout, a transcript, or a test result in a chat and say "add this to the research repository."
-- Claude cleans up the file, flags personal information, and writes the catalog entry.
+Less than you'd think. Share a readout, a transcript, or a test result in a chat and say "add this to the research repository." Claude cleans up the file, flags personal information, and writes the catalog entry.
 
 </details>
 
 <details>
 <summary><b>Can I try it before loading my own research?</b></summary>
 
-- Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and ask away.
-- All of the sample data is fictional.
+Yes. Load the sample files in [`examples/`](examples/) into a Claude Project and ask away. All of the sample data is fictional.
 
 </details>
 
