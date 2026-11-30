@@ -8,21 +8,37 @@ This queryable UX research repository lets your stakeholders query your second r
 
 ## How it works
 
-**1. Your research lives in a shared Claude Project.**
+### 1. Set it up once
 
-![The Research Repository project in Claude](assets/project-home.png)
+Upload your past research to a shared Claude Project: interview readouts, surveys, support themes, A/B test results, and metric snapshots. The setup skill writes the Project's instructions for you, so there's nothing to configure by hand.
 
-**2. Your studies, tests, and data sit in the Project, cataloged in one source manifest.**
+<p align="center">
+  <img src="assets/project-home.png" alt="The Research Repository project in Claude" width="720">
+</p>
 
-![The Project's research files and source manifest](assets/source-files.png)
+### 2. Every source is cataloged
 
-**3. Anyone asks a question in plain language and gets a cited answer.**
+Each file gets a source ID, and one source manifest lists every study with its method, sample size, date, and status. That catalog is what lets every answer cite exactly where a claim came from, and flag sources that are small, raw, or out of date.
 
-![A cited answer from the repository](assets/cited-answer.png)
+<p align="center">
+  <img src="assets/source-files.png" alt="The Project's research files and source manifest" width="720">
+</p>
 
-**4. If the answer isn't there, it says so and sends them to you.**
+### 3. Stakeholders ask, and get a cited answer
 
-![The repository saying an answer isn't there](assets/not-in-repository.png)
+A PM, designer, or exec asks in plain language. The answer leads with the main finding, says how strong the evidence is, notes any data problems, and lists its sources. It ends with your name and how to reach you.
+
+<p align="center">
+  <img src="assets/cited-answer.png" alt="A cited answer from the repository" width="720">
+</p>
+
+### 4. When the evidence isn't there, it says so
+
+No guessing, and no filling gaps with "best practices." It names the closest related evidence, then gives the person a one-line research request to send you. Those requests show you what to research next.
+
+<p align="center">
+  <img src="assets/not-in-repository.png" alt="The repository saying an answer isn't there" width="720">
+</p>
 
 *Screenshots are from a real Claude Project loaded with the fictional sample data in [`examples/`](examples/).*
 
